@@ -25,19 +25,33 @@
   - 先阅读理解文档中的内容，然后了解一些常规用法，最后拟定一份文字大纲，通过后开始行文
   - 完成入门文档之后，以`jupyter notebook`的形式提交在本repo，要求一个任务需要的所有文件都放在一个文件夹里（避免提交的时候互相干扰）
 
-分类   | 知识点               | 难度 | 简介                                          | 大纲 | 负责人
----- | ----------------- | -- | ------------------------------------------- | -- | ---
-入门   | PYNQZ1/Z2板卡上手     | ⭐  | 开机、启动、网络配置、连接到jupyter、samba使用               |    |
-入门   | ZCU104板卡上手        | ⭐  | 开机、启动、网络配置、连接到jupyter、samba使用               |    |
-入门   | Jupyter使用介绍       | ⭐  | jupyter本身功能特点使用、在PYNQ嵌入式板子中能额外做什么           |    |
-入门   | python介绍          | ⭐  | 文档中的分解质因数、数据搬移、异步IO的例子、pip使用                |    |
-IP介绍 | Audio             | ⭐  | Audio的使用、音频相关知识                             |    |
-IP介绍 | AxiGPIO           | ⭐  | gpio的使用、gpio相关知识、ps gpio与axi gpio           |    |
-IP介绍 | AxiIIC            | ⭐  | iic的使用、ps iic与axi iic、iic相关知识               |    |
-IP介绍 | Video             | ⭐⭐ | 视频通路的介绍                                     |    |
-IP介绍 | Logictool-Boolean | ⭐⭐ | Logictool中的Boolean generator                |    |
-IP介绍 | Logictool-FSM     | ⭐⭐ | Logictool中的FSM generator                    |    |
-IP介绍 | Logictool-Pattern | ⭐⭐ | Logictool中的Pattern generator 这三个任务最好由同一个人来接 |
+分类        | 标题                            | 难度  | 简介                                              | 大纲 | 负责人
+--------- | ----------------------------- | --- | ----------------------------------------------- | -- | ---
+入门        | PYNQZ1/Z2板卡上手                 | ⭐   | 开机、启动、网络配置、连接到jupyter、samba使用                   |    |
+入门        | ZCU104板卡上手                    | ⭐   | 开机、启动、网络配置、连接到jupyter、samba使用                   |    |
+入门        | Jupyter使用介绍                   | ⭐   | jupyter本身功能特点使用、在PYNQ嵌入式板子中能额外做什么               |    |
+入门        | python介绍                      | ⭐   | 文档中的分解质因数、数据搬移、异步IO的例子、pip使用                    |    |
+IP介绍      | Audio                         | ⭐   | Audio的使用、音频相关知识                                 |    |
+IP介绍      | AxiGPIO                       | ⭐   | gpio的使用、gpio相关知识、ps gpio与axi gpio               |    |
+IP介绍      | AxiIIC                        | ⭐   | iic的使用、ps iic与axi iic、iic相关知识                   |    |
+IP介绍      | Video                         | ⭐⭐  | 视频通路的介绍                                         |    |
+IP介绍      | Logictool-Boolean             | ⭐⭐  | Logictool中的Boolean generator                    |    |
+IP介绍      | Logictool-FSM                 | ⭐⭐  | Logictool中的FSM generator                        |    |
+IP介绍      | Logictool-Pattern             | ⭐⭐  | Logictool中的Pattern generator 这三个任务最好由同一个人来接     |    |
+IP介绍      | IOP-Pmod                      | ⭐⭐⭐ | 介绍IOP-PMOD、运行3-5个iop-pmod的传感器例子                 |    |
+IP介绍      | IOP-Arduino                   | ⭐⭐⭐ | 介绍IOP-ARDUINO、运行3-5个iop-arduino的传感器例子           |    |
+IP介绍      | IOP-RPi                       | ⭐⭐  | 介绍IOP-RPi                                       |    |
+IP介绍      | PMBUS                         | ⭐   | 介绍pmbus、libsensor、数据可视化的方法                      |    |
+IP介绍      | Overlay class                 | ⭐   | 介绍Overlay class提供的API(包括下载比特流、查看overlay中的ip列表等) |    |
+IP介绍      | PL与Bitstream                  | ⭐   | 介绍PL与Bitstream class提供的API                      |    |
+Overlay开发 | Overlay design与board settings | ⭐   | 简单介绍overlay的概念、开发中需要注意的板子配置                     |    |
+Overlay开发 | PS/PL interface               | ⭐⭐  | gpio/mmio/xlnk/dma/interrupt                    |    |
+Overlay开发 | PYNQ microblaze subsystem     | ⭐⭐⭐ | PYNQ的microblaze子系统介绍、内存架构、如何编写mb应用              |    |
+Overlay开发 | Microblaze RPC+Library        | ⭐⭐  | microblaze在jupyternotebook里被编译、调用的机制            |    |
+Overlay开发 | Python-C结合                    | ⭐   | CFFI                                            |    |
+Overlay开发 | Python异步IO与PYNQ的结合            | ⭐   | Python异步IO、硬件中使用异步io做中断                         |    |
+Overlay开发 | python打包与分发                   | ⭐   | 介绍pynq overlay如何打包与分发                           |    |
+Overlay开发 | Overlay tutorial              | ⭐⭐  | 介绍自底向上如何构建Overlay                               |
 
 ## 案例
 
