@@ -51,7 +51,6 @@ Overlay开发 | Overlay tutorial              | ⭐⭐  | 介绍自底向上如�
 ## 案例
 
 - 领取案例流程：
-
   - 领取任务，在wiki上登记，在群里吼一声
   - xupsh账号会fork一份代码，如果对原案例有修改就直接在fork的repo上进行修改（主要是README）
   - 先跑通原案例，然后拟定一份文字大纲，通过后开始行文
@@ -59,6 +58,8 @@ Overlay开发 | Overlay tutorial              | ⭐⭐  | 介绍自底向上如�
 
 分类   | 案例          | 难度  | 简介                                                                             | 大纲 | 负责人
 ---- | ----------- | --- | ------------------------------------------------------------------------------ | -- | ---
+基础  | BaseOverlay    | ⭐⭐⭐ | 从整体层面介绍BaseOverlay的框图，以及它能被用来做什么      |    |
+基础  | LogictoolOverlay    | ⭐⭐⭐ | 从整体层面介绍LogictoolOverlay的框图，以及它能被用来做什么      |    |
 物联网  | IIOT电机控制    | ⭐⭐⭐ | 采用 Python 加速边缘分析和机器学习在工业物联网的应用 案例地址：<https://github.com/Xilinx/IIoT-SPYN>      |    |
 物联网  | PYNQ-Bot机器人 | ⭐⭐  | 使用PYNQ简单的控制小车 案例地址：<https://github.com/Xilinx/PYNQ-BOT>                        |    |
 人工智能 | PYNQ-BNN    | ⭐⭐⭐ | 基于Pynq的二值神经网络BNN 案例地址：<https://github.com/Xilinx/bnn-PYNQ/>                    |    |
