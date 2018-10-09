@@ -68,5 +68,6 @@ Overlay开发 | Overlay tutorial              | ⭐⭐  | 介绍自底向上如�
 人工智能 | CNN-PYNQ    | ⭐⭐⭐ | 在PYNQ上运行CNN <https://github.com/awai54st/PYNQ-Classification>                  |    |
 机器视觉 | PYNQ-CV     | ⭐⭐⭐ | 在PYNQ上使用xfopencv来加速常规cv处理 案例地址：<https://github.com/Xilinx/PYNQ-ComputerVision> |    |
 机器视觉 | cv2pynq     | ⭐⭐⭐ | 在PYNQ上加速OpenCV处理函数 案例地址：<https://github.com/wbrueckner/cv2pynq>                |    | 黄泽鹏
+机器视觉 | cv2pynq-hardware     | ⭐⭐⭐ | 在PYNQ上加速OpenCV处理函数 案例地址：<https://github.com/wbrueckner/cv2pynq>                |    | 
 机器视觉 | VectorBlox  | ⭐⭐⭐ | HDMI视频处理 案例地址：<https://github.com/VectorBlox/PYNQ>                             |    |
 基础   | Spynq       | ⭐⭐  | Apache Spark on PYNQ 案例地址：<https://github.com/AcceleratedCloud/Spynq>          |
