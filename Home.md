@@ -71,3 +71,5 @@ Overlay开发 | Overlay tutorial              | ⭐⭐  | 介绍自底向上如�
 机器视觉 | cv2pynq-hardware     | ⭐⭐⭐ | 在PYNQ上加速OpenCV处理函数的硬件hls部分 案例地址：<https://github.com/wbrueckner/cv2PYNQ-The-project-behind-the-library>                |    | 
 机器视觉 | VectorBlox  | ⭐⭐⭐ | HDMI视频处理 案例地址：<https://github.com/VectorBlox/PYNQ>                             |    |
 基础   | Spynq       | ⭐⭐  | Apache Spark on PYNQ 案例地址：<https://github.com/AcceleratedCloud/Spynq>          |
+人工智能   | PYNQ-LSTM       | ⭐⭐⭐  | 另一个基于Pynq的LSTM 案例地址： https://github.com/Xilinx/LSTM-PYNQ        |
+基础   | PYNQ-HLS      | ⭐⭐⭐  | A Tutorial on Putting High-Level Synthesis cores in PYNQ      |
