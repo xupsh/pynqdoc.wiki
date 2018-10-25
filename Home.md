@@ -47,8 +47,9 @@ Overlay开发 | Python-C结合                    | ⭐   | CFFI                
 Overlay开发 | Python异步IO与PYNQ的结合            | ⭐   | Python异步IO、硬件中使用异步io做中断                         |    |
 Overlay开发 | python打包与分发                   | ⭐   | 介绍pynq overlay如何打包与分发                           |    |
 Overlay开发 | Overlay tutorial              | ⭐⭐  | 介绍自底向上如何构建Overlay                               |
-基础 | 硬件工程师如何用好github | ⭐ | |
-基础 | pynq开发者如何用好git和pip | ⭐ | |
+入门 | 硬件工程师如何用好github | ⭐ | |
+入门 | pynq开发者如何用好git和pip | ⭐ | |
+深入 | 如何使用petalinux为pynq生成驱动ko和zImage | ⭐⭐ | |
 ## 案例
 
 - 领取案例流程：
